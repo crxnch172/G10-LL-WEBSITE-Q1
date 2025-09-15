@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Oswald', sans-serif;
+
+}
+
+img{
+    display: flex;
+    width: 28%;
+    flex-direction: column;
+    color: #FFF;
+}
+
+p {
+    border-top: 2px solid #000000;
+    max-width: 85%;
+}
+
+header{
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 200px;
+    transition: 0.5s ease;
+    background-color: #cdb114;
+    /* background: linear-gradient(135deg, #271033, #383961); */
+    box-shadow: 0 12px 64px rgba(16, 196, 43, 0.3), 0 4px 16px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}   
+
+header .brand{
+    color: #FFF;
+    font-size: 2.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    max-width: 50%;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+header .brand:hover {
+    transform: translateY(-2px);
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+header .navigation{
+    position: relative;
+}
+
+header .navigation  .navigation-items  a{
+    position: relative;
+    color: #FFF;
+    font-weight: 500;
+    font-size: 1.2em;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s ease;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+section{
+    padding: 100px 200px;
+}
+
+/* Journey tab */
+
+journey-page {
+    overflow: auto !important;
+}
+
+.journey-page .journey-section {
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.journey-section {
+    padding: 100px 5% 50px;
+    background: linear-gradient(135deg, #383961, #271033);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    height: 100vh;
+}
+
+.journey-section h1 {
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.journey-socials {
+    position: fixed;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 100;
+}
+
+.journey-socials a {
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+.journey-socials a:hover {
+    color: #808080;
+    transform: scale(1.2);
+}
+
+.journey-socials i {
+    font-size: 1.5rem;
+}
+
+/* Firefox scrollbar for journey page */
+.journey-page {
+    scrollbar-color: rgba(80, 80, 80, 0.7) rgba(0, 0, 0, 0.1);
+}
+
+.journey-section {
+    overflow-y: auto !important;
+    height: 100vh;
+    padding-bottom: 50px; 
+}
+
+/* New Journey Layout Styles */
+.journey-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.journey-milestone {
+    display: flex;
+    width: 100%;
+    margin-bottom: 60px;
+    position: relative;
+}
+
+.journey-image {
+    flex: 1;
+    max-width: 30%;
+    padding: 10px;
+}
+
+.journey-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.journey-image img:hover {
+    transform: scale(1.05);
+}
+
+.journey-content {
+    flex: 2;
+    max-width: 40%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.journey-date {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.journey-content h3 {
+    color: #fff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.journey-content p {
+    color: #fff;
+    line-height: 1.6;
+    margin-bottom: 0;
+    border-top: none;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .journey-milestone {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .journey-image, .journey-content {
+        max-width: 100%;
+        margin: 10px 0;
+    }
+}
